@@ -1,20 +1,31 @@
 
 ## usint ruff on vscocde
 
+拡張機能charliermarshのRuffをinstall後、.vscode/settings.jsonに以下を追加する.
+.vscode/がない場合は作ればOK
+
+https://github.com/astral-sh/ruff-vscode
+
+pyproject.tomlの内容でreformatされる
+
+
+
 ```json
-{
-    "[python]": {
-      "editor.formatOnSave": true,
-      "editor.codeActionsOnSave": {
-        "source.fixAll": "explicit",
-        "source.organizeImports": "explicit"
-      },
-      "editor.defaultFormatter": "charliermarsh.ruff"
+  {
+    "notebook.formatOnSave.enabled": true, # notebook 保存時にフォーマットする
+    "notebook.codeActionsOnSave": {
+      "notebook.source.fixAll": "explicit", # 保存時に lint 違反を修正する
+      "notebook.source.organizeImports": "explicit" # 保存時にインポートを整理
     },
-    "python.testing.pytestArgs": [
-      "tests"
-    ],
-    "python.testing.unittestEnabled": false,
-    "python.testing.pytestEnabled": true
+    "[python]": { # python ファイルの設定
+        "editor.formatOnSave": true,
+        "editor.codeActionsOnSave": {
+          "source.fixAll": "explicit", # 保存時に lint 違反を修正する
+          "source.organizeImports": "explicit" # 保存時にインポートを整理
+        },
+        "editor.defaultFormatter": "charliermarsh.ruff"
+      }
   }
 ```
+
+[【Python】Linter・Formatter決定版 Ruffの詳細設定](https://zenn.dev/mutex_inc/articles/4183b992ccd701)
