@@ -1,7 +1,16 @@
+```
+alias gs="git status"
+alias gg="git log --graph --oneline --all"
+alias gb="git branch -a"
+
+```
+
 まずやること
 
 ```
-git fetch -a
+git fetch -ap
+git fetch --all
+git fetch --prune # 削除されたリモートブランチを除去
 git branch -a
 
 ```
