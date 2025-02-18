@@ -1,3 +1,10 @@
+まずやること
+
+```
+git fetch -a
+git branch -a
+
+```
 
 basic
 
