@@ -36,7 +36,8 @@ git rebase --abort
 
 ```
 
-mainが、featureよりも先に行っているばあい
+mainが、featureよりも先に行っているばあい -> rebaseできない. mergeが良い.
+二度修正が入ることになって前後関係がおかしくなる. 
 ```
 ---------main
   \______remote/feat (rebase可能)
