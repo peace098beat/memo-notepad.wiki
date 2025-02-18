@@ -22,7 +22,7 @@ git push origin --delete develop
 
 ```
 
-# PR
+PR
 
 ```
 git pull --rebase
