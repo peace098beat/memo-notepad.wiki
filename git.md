@@ -106,3 +106,6 @@ Git は以下の３つの方法を示しています。それぞれの方法の�
 
 fast-forwadのみを許す方が良さそう.
 
+
+逆Mergeの運用
+[GitのRebaseによるBranchの運用 | DevelopersIO](https://dev.classmethod.jp/articles/development-flow-with-branch-and-rebase-by-git/)
