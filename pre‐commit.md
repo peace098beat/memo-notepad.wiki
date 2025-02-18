@@ -6,7 +6,10 @@ pre-commit install
 
 pre-commit run
 
+pre-commit run --all-files
 """
+
+
 [Ruff + pre-commitでコミット時にコード品質を保ちたい](https://zenn.dev/nowa0402/articles/79aaeb8db5731c)
 
 
