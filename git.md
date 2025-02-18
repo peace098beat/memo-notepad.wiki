@@ -67,3 +67,39 @@ git pull --rebase
 --------main______local/feat____remote/feat = ____remote/feat
 
 ```
+
+git pullのマージ方法
+
+```
+❯ git pull origin main
+From github.com:accelstars/oxygen-desaturation-event-detector
+ * branch            main       -> FETCH_HEAD
+hint: You have divergent branches and need to specify how to reconcile them.
+hint: You can do so by running one of the following commands sometime before
+hint: your next pull:
+hint: 
+hint:   git config pull.rebase false  # merge (the default strategy)
+hint:   git config pull.rebase true   # rebase
+hint:   git config pull.ff only       # fast-forward only
+hint: 
+hint: You can replace "git config" with "git config --global" to set a default
+hint: preference for all repositories. You can also pass --rebase, --no-rebase,
+hint: or --ff-only on the command line to override the configured default per
+hint: invocation.
+fatal: Need to specify how to reconcile divergent branches.
+```
+
+
+Git は以下の３つの方法を示しています。それぞれの方法の特徴は次の通りです。
+
+- マージ（merge）
+コマンド：git config pull.rebase false
+説明：リモートブランチの変更とローカルブランチの変更をマージコミットによって統合します。標準ではこの方法が使われます。
+
+- リベース（rebase）
+コマンド：git config pull.rebase true
+説明：ローカルブランチでの変更を、リモートブランチの先頭に再適用する形で履歴を整理します。コミット履歴が一列に並ぶため、わかりやすくなる利点があります。
+
+- ファストフォワードのみ（fast-forward only）
+コマンド：git config pull.ff only
+説明：リモートブランチに対してローカルブランチの変更が完全に連続している場合のみ更新を行います。分岐があった場合はエラーを返すため、履歴の分岐を許さない方針です。
