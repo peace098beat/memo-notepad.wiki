@@ -15,6 +15,8 @@ git push origin --delete develop
 # PR
 
 ```
+git pull --rebase
+
 rebase可能な場合
 git switch bugfix
 git rebase origin/main
@@ -26,4 +28,19 @@ git rebase --abort
 git diff origin/main...add_ci
 # もしくは、コミット履歴の関係を視覚的に確認
 git log --graph --oneline --all
+```
+
+mainが、featureよりも先に行っているばあい
+```
+---------main
+  \______remote/feat (rebase可能)
+
+git switch feat
+git rebase origin/main
+--------main______local/feat
+  \______remote/feat (rebase可能)
+
+git pull --rebase
+--------main______local/feat____remote/feat = ____remote/feat
+
 ```
