@@ -1,4 +1,14 @@
 
+basic
+
+```
+# 変更の差分を確認
+git diff origin/main...add_ci
+# もしくは、コミット履歴の関係を視覚的に確認
+git log --graph --oneline --all
+```
+
+ブランチ削除
 ```
 # ブランチ削除
 一度別のブランチに移動
@@ -24,10 +34,6 @@ git rebase origin/main
 # 問題があれば中止
 git rebase --abort
 
-# 変更の差分を確認
-git diff origin/main...add_ci
-# もしくは、コミット履歴の関係を視覚的に確認
-git log --graph --oneline --all
 ```
 
 mainが、featureよりも先に行っているばあい
