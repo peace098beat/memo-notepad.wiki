@@ -118,7 +118,13 @@ fast-forwadのみを許す方が良さそう.
 
 
 逆Mergeの運用
+
 [GitのRebaseによるBranchの運用 | DevelopersIO](https://dev.classmethod.jp/articles/development-flow-with-branch-and-rebase-by-git/)
 
+
 ファイル削除
+
+ファイルは一度追加すると削除できないと思うこと。rm してもリポジトリに残る.
+極力入れない。入れても小さいファイルを。
+
 [Gitの歴史上から特定のファイルを削除したい](https://zenn.dev/flyingbarbarian/articles/aaf59c07b71a34)
