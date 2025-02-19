@@ -119,3 +119,6 @@ fast-forwadのみを許す方が良さそう.
 
 逆Mergeの運用
 [GitのRebaseによるBranchの運用 | DevelopersIO](https://dev.classmethod.jp/articles/development-flow-with-branch-and-rebase-by-git/)
+
+ファイル削除
+[Gitの歴史上から特定のファイルを削除したい](https://zenn.dev/flyingbarbarian/articles/aaf59c07b71a34)
