@@ -65,4 +65,8 @@ repos:
 各pre-commitの設定のデフォルト値は、
 https://github.com/astral-sh/ruff-pre-commit/の、.pre-commit-config.yamlを見れば良い.
 
+mypyがないと言われる場合
+```
+source .venv/bin/activate
+```
 
