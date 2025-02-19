@@ -1,7 +1,17 @@
 ```
-alias gs="git status"
-alias gg="git log --graph --oneline --all"
-alias gb="git branch -a"
+
+alias gs='git status'
+alias ga='git add'
+alias gc='git commit'
+alias gp='git push'
+alias gd='git diff'
+alias gdc='git diff --cached'
+alias gb='git branch -a'
+alias gsw='git switch'
+alias gl='git log --oneline'
+alias gg="git log --oneline --graph"
+alias gla='git log --oneline'
+alias gga="git log --oneline --graph -all "
 
 ```
 
