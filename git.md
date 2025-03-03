@@ -52,7 +52,13 @@ PR
 基本は逆マージする
 
 ```
-❯ git pull origin main
+git fetch -ap
+git switch main 
+git pull
+
+git switch feature
+git pull
+git merge main
 ```
 
 
