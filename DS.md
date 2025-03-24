@@ -1,0 +1,11 @@
+
+```
+# OPTIONAL: Load the "autoreload" extension so that code can change
+%load_ext autoreload
+
+# OPTIONAL: always reload modules so that as you change code
+# in {{ cookiecutter.module_name }}, it gets loaded
+%autoreload 2
+
+from {{ cookiecutter.module_name }}.data import make_dataset
+```
